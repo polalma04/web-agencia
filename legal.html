@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aviso legal y privacidad · Obert</title>
+<meta name="description" content="Aviso legal, política de privacidad y cookies de Obert.">
+<meta name="theme-color" content="#15203a">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2315203a'/%3E%3Cg fill='%238d9bb0'%3E%3Crect x='14' y='16' width='36' height='6' rx='1.5'/%3E%3Crect x='14' y='25' width='36' height='6' rx='1.5'/%3E%3Crect x='14' y='34' width='36' height='6' rx='1.5'/%3E%3C/g%3E%3Crect x='14' y='43' width='36' height='6' rx='1.5' fill='%23ff5b3a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+:root{
+  --canvas:#15203a;--panel:#203052;--zinc:#8d9bb0;--light:#ffe2ad;--accent:#ff5b3a;
+  --text-secondary:#b9c2d3;--text-primary:#f5f1e8;--line:rgba(141,155,176,.22);
+  --ease-out:cubic-bezier(.22,1,.36,1);
+  --f-display:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --f-body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{background:var(--canvas);scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;background:var(--canvas);color:var(--text-primary);font-family:var(--f-body);font-size:1.0625rem;line-height:1.65;-webkit-font-smoothing:antialiased}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+[hidden]{display:none!important}
+a{color:var(--light);text-underline-offset:3px}
+a:hover{color:var(--text-primary)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px;padding:0 clamp(14px,4vw,40px);background:rgba(21,32,58,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.brand{display:inline-flex;align-items:center;gap:10px;font-family:var(--f-display);font-weight:800;font-size:1.25rem;color:var(--text-primary);text-decoration:none}
+.brand svg{width:32px;height:32px}
+.lang{display:flex;border:1.5px solid rgba(141,155,176,.45);border-radius:999px;padding:3px}
+.lang button{font:500 .78rem var(--f-mono);color:var(--text-secondary);background:none;border:0;border-radius:999px;padding:6px 10px;min-height:32px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--text-primary);color:var(--canvas)}
+main{max-width:72ch;margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,5vw,32px) 72px}
+.back{display:inline-flex;gap:.4em;font-weight:600;text-decoration:none;margin-bottom:28px}
+h1{font-family:var(--f-display);font-weight:800;font-size:clamp(2rem,6vw,3rem);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px}
+.upd{font:500 .82rem var(--f-mono);color:var(--zinc);margin:0 0 20px}
+.toc{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 8px;padding:0;list-style:none;font-weight:600}
+h2{font-family:var(--f-display);font-weight:700;font-size:clamp(1.5rem,4vw,2rem);line-height:1.15;margin:56px 0 6px;padding-top:24px;border-top:1px solid var(--line);scroll-margin-top:80px}
+h3{font-size:1.06rem;font-weight:600;margin:28px 0 4px;color:var(--text-primary)}
+p,li{color:var(--text-secondary)}
+p{margin:0 0 12px}
+ul{padding-left:1.2em;margin:0 0 12px}
+li{margin:4px 0}
+.data{list-style:none;padding:16px 20px;background:var(--panel);border-radius:14px;border:1px solid var(--line)}
+.data b{color:var(--text-primary);font-weight:600}
+footer{border-top:1px solid var(--line);padding:28px clamp(18px,5vw,32px);text-align:center;font-size:.85rem;color:var(--zinc)}
+@media (max-width:350px){.brand span{display:none}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="index.html" id="home"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#203052"/><g fill="#8d9bb0"><rect x="14" y="16" width="36" height="6" rx="1.5"/><rect x="14" y="25" width="36" height="6" rx="1.5"/><rect x="14" y="34" width="36" height="6" rx="1.5"/></g><rect x="14" y="43" width="36" height="6" rx="1.5" fill="#ff5b3a"/></svg><span>Obert</span></a>
+  <div class="lang" role="group" aria-label="Idioma">
+    <button type="button" data-lang="ca" aria-pressed="false">CA</button>
+    <button type="button" data-lang="es" aria-pressed="true">ES</button>
+    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+  </div>
+</header>
+
+<main>
+
+<!-- ======================= CASTELLANO ======================= -->
+<article data-l="es" lang="es">
+  <a class="back" href="index.html"><span aria-hidden="true">←</span> Volver a la web</a>
+  <h1>Aviso legal y privacidad</h1>
+  <p class="upd">Última actualización: diciembre de 2026</p>
+  <ul class="toc"><li><a href="#aviso">Aviso legal</a></li><li><a href="#privacidad">Privacidad</a></li><li><a href="#cookies">Cookies</a></li></ul>
+
+  <h2 id="aviso">Aviso legal</h2>
+  <h3>Quién está detrás de esta web</h3>
+  <p>En cumplimiento de la Ley 34/2002, de servicios de la sociedad de la información y de comercio electrónico (LSSI-CE), estos son los datos del titular de esta web:</p>
+  <ul class="data">
+    <li><b>Titular:</b> Pol Alegre Martinez</li>
+    <!-- PENDIENTE (alta de autónomo): <li><b>NIF:</b> ...</li> <li><b>Domicilio:</b> ...</li> -->
+    <li><b>Email:</b> <a href="mailto:polalma004@gmail.com">polalma004@gmail.com</a></li>  </ul>
+  <h3>Para qué sirve esta web</h3>
+  <p>Esta web presenta los servicios de la agencia Obert: webs, bots para web, WhatsApp e Instagram, y webs de fidelización para negocios.</p>
+  <h3>Uso de la web</h3>
+  <p>Al navegar por ella aceptas usarla de buena fe y de acuerdo con la ley.</p>
+  <h3>Propiedad intelectual</h3>
+  <p>Los textos, el diseño, las ilustraciones y el código de esta web son de Pol Alegre Martinez o se usan con permiso. No se pueden copiar ni reutilizar sin autorización por escrito.</p>
+  <h3>Responsabilidad</h3>
+  <p>Cuidamos que la información sea correcta y esté al día, pero puede contener algún error puntual. No respondemos del mal uso que se haga de la web ni del contenido de webs externas enlazadas.</p>
+  <h3>Ley aplicable</h3>
+  <p>Esta web se rige por la ley española.</p>
+
+  <h2 id="privacidad">Política de privacidad</h2>
+  <h3>Responsable del tratamiento</h3>
+  <p>Pol Alegre Martinez. Email: <a href="mailto:polalma004@gmail.com">polalma004@gmail.com</a>.</p>
+  <h3>Qué datos recogemos</h3>
+  <p>Solo los que escribes en el formulario de contacto: tu nombre, el nombre de tu negocio, tu teléfono o email, lo que te interesa y tu mensaje.</p>
+  <h3>Para qué los usamos</h3>
+  <p>Para contestarte y prepararte la propuesta que nos pides. No te enviaremos publicidad sin tu permiso y no tomamos decisiones automáticas con tus datos.</p>
+  <h3>Base legal</h3>
+  <p>Tu consentimiento, que nos das al marcar la casilla y enviar el formulario (art. 6.1.a del RGPD), y la aplicación de medidas precontractuales a petición tuya (art. 6.1.b del RGPD).</p>
+  <h3>Cuánto tiempo los guardamos</h3>
+  <p>Mientras hablamos de tu propuesta. Si no llegamos a trabajar juntos, los borramos como máximo en un año. Si te haces cliente, los guardamos mientras dure la relación y durante los plazos que exige la ley.</p>
+  <h3>Quién más los ve</h3>
+  <p>No vendemos ni cedemos tus datos a nadie. Para que la web funcione usamos estos proveedores, que solo tratan los datos por encargo nuestro:</p>
+  <ul>
+    <li><b>Formspree, Inc.</b> (Estados Unidos): recibe el formulario y nos lo reenvía por email.</li>
+    <li><b>Vercel Inc.</b> (Estados Unidos): aloja la web.</li>
+    <li><b>Google</b> (Google Fonts): sirve los tipos de letra de la web. Al cargarlos, tu navegador se conecta a sus servidores y les envía tu dirección IP.</li>
+  </ul>
+  <p>Las transferencias a Estados Unidos se hacen con las garantías que pide el RGPD, como el Marco de Privacidad de Datos UE-EE. UU. o las cláusulas contractuales tipo de la Comisión Europea.</p>
+  <h3>Tus derechos</h3>
+  <p>Puedes pedir en cualquier momento ver tus datos, corregirlos, borrarlos, limitar su uso, oponerte a que los usemos o llevártelos a otro sitio. También puedes retirar tu consentimiento. Escríbenos a <a href="mailto:polalma004@gmail.com">polalma004@gmail.com</a>. Si crees que no hemos tratado bien tus datos, puedes reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es" rel="noopener">www.aepd.es</a>).</p>
+  <h3>Seguridad</h3>
+  <p>La web funciona con conexión cifrada (HTTPS) y los mensajes que nos envías solo los leemos nosotros.</p>
+
+  <h2 id="cookies">Cookies</h2>
+  <p>Esta web no usa cookies de publicidad ni de análisis, y no te sigue de una web a otra. Por eso no te enseñamos ningún aviso de cookies.</p>
+  <p>Solo guarda en tu navegador el idioma que eliges (CA, ES o EN), para enseñarte la web en ese idioma la próxima vez. Es un dato técnico, no sale de tu dispositivo y puedes borrarlo desde los ajustes de tu navegador.</p>
+  <p>Si algún día añadimos cookies de análisis o de publicidad, te pediremos permiso antes y actualizaremos esta página.</p>
+</article>
+
+<!-- ======================= CATALÀ ======================= -->
+<article data-l="ca" lang="ca" hidden>
+  <a class="back" href="index.html"><span aria-hidden="true">←</span> Tornar al web</a>
+  <h1>Avís legal i privacitat</h1>
+  <p class="upd">Darrera actualització: desembre de 2026</p>
+  <ul class="toc"><li><a href="#ca-aviso">Avís legal</a></li><li><a href="#ca-privacidad">Privacitat</a></li><li><a href="#ca-cookies">Galetes</a></li></ul>
+
+  <h2 id="ca-aviso">Avís legal</h2>
+  <h3>Qui hi ha darrere d'aquest web</h3>
+  <p>En compliment de la Llei 34/2002, de serveis de la societat de la informació i de comerç electrònic (LSSI-CE), aquestes són les dades del titular d'aquest web:</p>
+  <ul class="data">
+    <li><b>Titular:</b> Pol Alegre Martinez</li>
+    <!-- PENDENT (alta d'autònom): <li><b>NIF:</b> ...</li> <li><b>Domicili:</b> ...</li> -->
+    <li><b>Correu electrònic:</b> <a href="mailto:polalma004@gmail.com">polalma004@gmail.com</a></li>  </ul>
+  <h3>Per a què serveix aquest web</h3>
+  <p>Aquest web presenta els serveis de l'agència Obert: webs, bots per a web, WhatsApp i Instagram, i webs de fidelització per a negocis.</p>
+  <h3>Ús del web</h3>
+  <p>En navegar-hi acceptes fer-ne un ús de bona fe i d'acord amb la llei.</p>
+  <h3>Propietat intel·lectual</h3>
+  <p>Els textos, el disseny, les il·lustracions i el codi d'aquest web són de Pol Alegre Martinez o s'utilitzen amb permís. No es poden copiar ni reutilitzar sense autorització per escrit.</p>
+  <h3>Responsabilitat</h3>
+  <p>Vetllem perquè la informació sigui correcta i estigui al dia, però pot contenir algun error puntual. No responem del mal ús que es faci del web ni del contingut de webs externs enllaçats.</p>
+  <h3>Llei aplicable</h3>
+  <p>Aquest web es regeix per la llei espanyola.</p>
+
+  <h2 id="ca-privacidad">Política de privacitat</h2>
+  <h3>Responsable del tractament</h3>
+  <p>Pol Alegre Martinez. Correu electrònic: <a href="mailto:polalma004@gmail.com">polalma004@gmail.com</a>.</p>
+  <h3>Quines dades recollim</h3>
+  <p>Només les que escrius al formulari de contacte: el teu nom, el nom del teu negoci, el teu telèfon o correu, el que t'interessa i el teu missatge.</p>
+  <h3>Per a què les fem servir</h3>
+  <p>Per respondre't i preparar-te la proposta que ens demanes. No t'enviarem publicitat sense el teu permís i no prenem decisions automàtiques amb les teves dades.</p>
+  <h3>Base legal</h3>
+  <p>El teu consentiment, que ens dones en marcar la casella i enviar el formulari (art. 6.1.a del RGPD), i l'aplicació de mesures precontractuals a petició teva (art. 6.1.b del RGPD).</p>
+  <h3>Quant de temps les guardem</h3>
+  <p>Mentre parlem de la teva proposta. Si no arribem a treballar junts, les esborrem com a màxim en un any. Si et fas client, les guardem mentre duri la relació i durant els terminis que exigeix la llei.</p>
+  <h3>Qui més les veu</h3>
+  <p>No venem ni cedim les teves dades a ningú. Perquè el web funcioni fem servir aquests proveïdors, que només tracten les dades per encàrrec nostre:</p>
+  <ul>
+    <li><b>Formspree, Inc.</b> (Estats Units): rep el formulari i ens el reenvia per correu.</li>
+    <li><b>Vercel Inc.</b> (Estats Units): allotja el web.</li>
+    <li><b>Google</b> (Google Fonts): serveix els tipus de lletra del web. En carregar-los, el teu navegador es connecta als seus servidors i els envia la teva adreça IP.</li>
+  </ul>
+  <p>Les transferències als Estats Units es fan amb les garanties que demana el RGPD, com el Marc de Privacitat de Dades UE-EUA o les clàusules contractuals tipus de la Comissió Europea.</p>
+  <h3>Els teus drets</h3>
+  <p>Pots demanar en qualsevol moment veure les teves dades, corregir-les, esborrar-les, limitar-ne l'ús, oposar-te que les fem servir o endur-te-les a un altre lloc. També pots retirar el teu consentiment. Escriu-nos a <a href="mailto:polalma004@gmail.com">polalma004@gmail.com</a>. Si creus que no hem tractat bé les teves dades, pots reclamar davant l'Agència Espanyola de Protecció de Dades (<a href="https://www.aepd.es" rel="noopener">www.aepd.es</a>).</p>
+  <h3>Seguretat</h3>
+  <p>El web funciona amb connexió xifrada (HTTPS) i els missatges que ens envies només els llegim nosaltres.</p>
+
+  <h2 id="ca-cookies">Galetes (cookies)</h2>
+  <p>Aquest web no fa servir galetes de publicitat ni d'analítica, i no et segueix d'un web a un altre. Per això no et mostrem cap avís de galetes.</p>
+  <p>Només guarda al teu navegador l'idioma que tries (CA, ES o EN), per mostrar-te el web en aquest idioma la propera vegada. És una dada tècnica, no surt del teu dispositiu i la pots esborrar des de la configuració del navegador.</p>
+  <p>Si algun dia hi afegim galetes d'analítica o de publicitat, et demanarem permís abans i actualitzarem aquesta pàgina.</p>
+</article>
+
+<!-- ======================= ENGLISH ======================= -->
+<article data-l="en" lang="en" hidden>
+  <a class="back" href="index.html"><span aria-hidden="true">←</span> Back to the website</a>
+  <h1>Legal notice and privacy</h1>
+  <p class="upd">Last updated: December 2026</p>
+  <ul class="toc"><li><a href="#en-aviso">Legal notice</a></li><li><a href="#en-privacidad">Privacy</a></li><li><a href="#en-cookies">Cookies</a></li></ul>
+
+  <h2 id="en-aviso">Legal notice</h2>
+  <h3>Who runs this website</h3>
+  <p>In compliance with Spanish Law 34/2002 on information society services and e-commerce (LSSI-CE), these are the details of the owner of this website:</p>
+  <ul class="data">
+    <li><b>Owner:</b> Pol Alegre Martinez</li>
+    <!-- PENDING (self-employed registration): <li><b>Tax ID (NIF):</b> ...</li> <li><b>Address:</b> ...</li> -->
+    <li><b>Email:</b> <a href="mailto:polalma004@gmail.com">polalma004@gmail.com</a></li>  </ul>
+  <h3>What this website is for</h3>
+  <p>This website presents the services of the Obert agency: websites, bots for web, WhatsApp and Instagram, and loyalty websites for businesses.</p>
+  <h3>Using the website</h3>
+  <p>By browsing it you agree to use it in good faith and in line with the law.</p>
+  <h3>Intellectual property</h3>
+  <p>The texts, design, illustrations and code of this website belong to Pol Alegre Martinez or are used with permission. They may not be copied or reused without written permission.</p>
+  <h3>Liability</h3>
+  <p>We take care that the information is correct and up to date, but it may contain the odd mistake. We are not responsible for misuse of the website or for the content of linked external websites.</p>
+  <h3>Applicable law</h3>
+  <p>This website is governed by Spanish law.</p>
+
+  <h2 id="en-privacidad">Privacy policy</h2>
+  <h3>Data controller</h3>
+  <p>Pol Alegre Martinez. Email: <a href="mailto:polalma004@gmail.com">polalma004@gmail.com</a>.</p>
+  <h3>What data we collect</h3>
+  <p>Only what you type in the contact form: your name, your business name, your phone or email, what you are interested in and your message.</p>
+  <h3>What we use it for</h3>
+  <p>To reply to you and prepare the proposal you ask for. We will not send you advertising without your permission, and we do not make automated decisions with your data.</p>
+  <h3>Legal basis</h3>
+  <p>Your consent, which you give by ticking the box and sending the form (Art. 6(1)(a) GDPR), and steps taken at your request before entering into a contract (Art. 6(1)(b) GDPR).</p>
+  <h3>How long we keep it</h3>
+  <p>While we discuss your proposal. If we don't end up working together, we delete it within one year at the latest. If you become a client, we keep it for as long as we work together and for the periods required by law.</p>
+  <h3>Who else sees it</h3>
+  <p>We never sell or share your data. To run the website we use these providers, who only process data on our behalf:</p>
+  <ul>
+    <li><b>Formspree, Inc.</b> (United States): receives the form and forwards it to us by email.</li>
+    <li><b>Vercel Inc.</b> (United States): hosts the website.</li>
+    <li><b>Google</b> (Google Fonts): serves the website's fonts. When they load, your browser connects to Google's servers and sends them your IP address.</li>
+  </ul>
+  <p>Transfers to the United States are made with the safeguards required by the GDPR, such as the EU-US Data Privacy Framework or the European Commission's standard contractual clauses.</p>
+  <h3>Your rights</h3>
+  <p>At any time you can ask to see your data, correct it, delete it, restrict its use, object to its use or take it elsewhere. You can also withdraw your consent. Email us at <a href="mailto:polalma004@gmail.com">polalma004@gmail.com</a>. If you think we have not handled your data properly, you can complain to the Spanish Data Protection Agency (<a href="https://www.aepd.es" rel="noopener">www.aepd.es</a>).</p>
+  <h3>Security</h3>
+  <p>The website runs over an encrypted connection (HTTPS) and only we read the messages you send us.</p>
+
+  <h2 id="en-cookies">Cookies</h2>
+  <p>This website uses no advertising or analytics cookies and does not follow you from one website to another. That is why we don't show you a cookie banner.</p>
+  <p>It only stores in your browser the language you choose (CA, ES or EN), so it shows you the website in that language next time. It is technical data, it never leaves your device and you can delete it in your browser settings.</p>
+  <p>If we ever add analytics or advertising cookies, we will ask for your permission first and update this page.</p>
+</article>
+
+</main>
+
+<footer>© 2026 Obert</footer>
+
+<script>
+(function () {
+  'use strict';
+  var LANGS = ['ca', 'es', 'en'];
+  var TITLES = { es: 'Aviso legal y privacidad · Obert', ca: 'Avís legal i privacitat · Obert', en: 'Legal notice and privacy · Obert' };
+  var GROUP = { es: 'Idioma', ca: 'Idioma', en: 'Language' };
+  function pick() {
+    try { var q = new URLSearchParams(location.search).get('lang'); if (LANGS.indexOf(q) > -1) return q; } catch (e) {}
+    try { var s = localStorage.getItem('lang'); if (LANGS.indexOf(s) > -1) return s; } catch (e) {}
+    var navs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'es'];
+    for (var i = 0; i < navs.length; i++) { var p = String(navs[i]).toLowerCase().slice(0, 2); if (LANGS.indexOf(p) > -1) return p; }
+    return 'es';
+  }
+  var arts = Array.prototype.slice.call(document.querySelectorAll('article[data-l]'));
+  var btns = Array.prototype.slice.call(document.querySelectorAll('.lang button'));
+  function show(l, save) {
+    if (save) { try { localStorage.setItem('lang', l); } catch (e) {} }
+    document.documentElement.lang = l;
+    document.title = TITLES[l];
+    arts.forEach(function (a) { a.hidden = a.getAttribute('data-l') !== l; });
+    btns.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === l)); });
+    document.querySelector('.lang').setAttribute('aria-label', GROUP[l]);
+    var home = 'index.html?lang=' + l;
+    document.getElementById('home').setAttribute('href', home);
+    Array.prototype.forEach.call(document.querySelectorAll('.back'), function (a) { a.setAttribute('href', home); });
+    return l;
+  }
+  var lang = show(pick(), false);
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      lang = show(b.getAttribute('data-lang'), true);
+      history.replaceState(null, '', location.pathname + '?lang=' + lang);
+      scrollTo(0, 0);
+    });
+  });
+  var h = location.hash.slice(1);
+  if (h && lang !== 'es') {
+    var target = document.getElementById(lang + '-' + h);
+    if (target) requestAnimationFrame(function () { target.scrollIntoView(); });
+  }
+})();
+</script>
+</body>
+</html>
